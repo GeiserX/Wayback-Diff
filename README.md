@@ -12,6 +12,7 @@
   <a href="https://github.com/GeiserX/Wayback-Diff/actions/workflows/main.yml"><img src="https://github.com/GeiserX/Wayback-Diff/actions/workflows/main.yml/badge.svg" alt="CI"/></a>
   <a href="https://github.com/GeiserX/Wayback-Diff/blob/main/LICENSE"><img src="https://img.shields.io/github/license/GeiserX/Wayback-Diff" alt="License"/></a>
   <a href="https://codecov.io/gh/GeiserX/Wayback-Diff"><img src="https://codecov.io/gh/GeiserX/Wayback-Diff/graph/badge.svg" alt="codecov"/></a>
+  <a href="https://owndata.club/projects/wayback-archive/"><img src="https://owndata.club/assets/badge/member.svg" alt="Member of OwnDataClub"/></a>
 </p>
 
 Comparing web pages gets hard once Wayback Machine injections, whitespace noise and visual changes the DOM does not show come into play. Wayback-Diff is a CLI that handles all three and tells you how much each change matters.
