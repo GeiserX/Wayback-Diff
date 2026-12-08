@@ -44,19 +44,16 @@ Add `--visual --markdown` for screenshots and a report (`pip install "wayback-di
 - [Development](https://github.com/GeiserX/Wayback-Diff/blob/main/docs/development.md): tests and contributing
 - [Related projects](https://github.com/GeiserX/Wayback-Diff/blob/main/docs/related.md)
 
-## Support this project
+## Useful tools & discounts
 
-**Disclosure.** The hosting and storage links below are affiliate links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
+If you run scheduled diffs or keep their results, these pair well with it:
 
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20% off your first plan (code `ZETQINFOOMAB`) for a Linux VPS to run scheduled page diffs.
-- [Railway](https://railway.com?referralCode=QfZlHJ): $20 starter credit for managed Docker deployments from GitHub.
-- [pCloud](https://partner.pcloud.com/r/159820): encrypted cloud storage and WebDAV backup target (up to 10 GB free, lifetime and recurring plans) for archiving diffs and screenshots.
+- **[pCloud](https://partner.pcloud.com/r/159820)** — encrypted cloud storage to archive your diffs and screenshots.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run scheduled page diffs; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
+- More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 
-See all active offers and ways to support GeiserX at [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
-
-[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on idle machines. Earnings depend on your country, ISP and hardware, and its sign-up links are referral links that support GeiserX projects too.
-
-A star on GitHub helps other people find the project. Direct support is open on [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) and [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+<sub>Some links above may be affiliate links — if you use them, the author may earn a small commission at no extra cost to you, which helps keep this project maintained. Direct support: [GitHub Sponsors](https://github.com/sponsors/geiserx) · [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).</sub>
 
 ## License
 
